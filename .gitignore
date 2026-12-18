@@ -1,0 +1,17 @@
+@'
+data/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+derby.log
+metastore_db/
+spark-warehouse/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+'@ | Out-File -FilePath .gitignore -Encoding utf8
